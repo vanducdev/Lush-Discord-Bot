@@ -1,0 +1,55 @@
+[2026-04-18 09:46:29] [ERROR]: Database connection error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[2026-04-18 09:56:10] [ERROR]: Error refreshing application (/) commands: Unknown Application
+[2026-04-18 09:57:35] [ERROR]: Error refreshing application (/) commands: Unknown Application
+[2026-04-18 10:24:01] [ERROR]: Error executing slash command help: Unknown interaction
+[2026-04-18 10:29:49] [ERROR]: Error executing slash command admin-shop: Cast to ObjectId failed for value "ưe" (type string) at path "_id" for model "Product"
+[2026-04-18 10:30:18] [ERROR]: Error executing slash command admin-shop: Cast to ObjectId failed for value "ksj" (type string) at path "_id" for model "Product"
+[2026-04-18 10:31:47] [ERROR]: Error executing slash command admin-shop: Unknown interaction
+[2026-04-18 10:51:04] [ERROR]: Error executing slash command admin-shop: The reply to this interaction has already been sent or deferred.
+[2026-04-18 10:51:31] [ERROR]: Error executing slash command admin-shop: The reply to this interaction has already been sent or deferred.
+[2026-04-18 10:51:54] [ERROR]: Error executing slash command admin-shop: The reply to this interaction has already been sent or deferred.
+[2026-04-18 10:54:32] [ERROR]: Error executing slash command admin-shop: The reply to this interaction has already been sent or deferred.
+[2026-04-18 11:35:51] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:35:55] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:36:00] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:36:09] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:36:13] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:43:16] [ERROR]: Error executing slash command shop: The reply to this interaction has not been sent or deferred.
+[2026-04-18 11:43:16] [ERROR]: Error executing slash command shop: The reply to this interaction has not been sent or deferred.
+[2026-04-18 11:44:13] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:44:13] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:44:21] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:44:21] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:47:36] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:47:36] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:47:36] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:47:41] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:47:41] [ERROR]: Select Menu Interaction Error: Interaction has already been acknowledged.
+[2026-04-18 11:47:41] [ERROR]: Select Menu Interaction Error: Interaction has already been acknowledged.
+[2026-04-18 11:48:18] [ERROR]: Error executing slash command shop: The reply to this interaction has not been sent or deferred.
+[2026-04-18 11:48:18] [ERROR]: Error executing slash command shop: The reply to this interaction has not been sent or deferred.
+[2026-04-18 11:48:18] [ERROR]: Error executing slash command shop: The reply to this interaction has not been sent or deferred.
+[2026-04-18 11:48:25] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:48:25] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:48:25] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:48:30] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 11:48:30] [ERROR]: Select Menu Interaction Error: Interaction has already been acknowledged.
+[2026-04-18 11:48:30] [ERROR]: Select Menu Interaction Error: Interaction has already been acknowledged.
+[2026-04-18 11:48:33] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:33] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:36] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:36] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:36] [ERROR]: Button Interaction Error: Interaction has already been acknowledged.
+[2026-04-18 11:48:42] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:42] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:48:42] [ERROR]: Button Interaction Error: Unknown interaction
+[2026-04-18 11:50:12] [ERROR]: Error executing slash command help: The reply to this interaction has already been sent or deferred.
+[2026-04-18 12:32:38] [ERROR]: Error executing slash command help: Interaction has already been acknowledged.
+[2026-04-18 12:33:49] [ERROR]: Error executing slash command help: The reply to this interaction has not been sent or deferred.
+[2026-04-18 12:33:49] [ERROR]: Error executing slash command help: The reply to this interaction has already been sent or deferred.
+[2026-04-18 12:33:54] [ERROR]: Error executing slash command help: The reply to this interaction has not been sent or deferred.
+[2026-04-18 12:33:54] [ERROR]: Error executing slash command help: The reply to this interaction has already been sent or deferred.
+[2026-04-18 12:34:27] [ERROR]: Error executing slash command help: Interaction has already been acknowledged.
+[2026-04-18 12:35:51] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 12:35:55] [ERROR]: Select Menu Interaction Error: Unknown interaction
+[2026-04-18 12:35:59] [ERROR]: Button Interaction Error: Unknown interaction
